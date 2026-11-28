@@ -15,17 +15,3 @@ Not an official Techfest page. Details shown are placeholders; the official site
 ## Tech
 HTML, CSS and JavaScript with Three.js r128 (loaded from cdnjs). No build step.
 
-## Run
-Open `index.html` in a browser with internet access (it loads Three.js and fonts from CDNs).
-
-## Publish on GitHub Pages
-1. Upload all files to the root of a public repository.
-2. Settings > Pages > Source: `main` / root > Save.
-3. Your site will be live at `https://<username>.github.io/<repo>/`.
-
-## Files
-| File | Purpose |
-|---|---|
-| `index.html` | Page structure and text |
-| `style.css` | Layout, type and responsive rules |
-| `main.js` | 3D scene, scroll camera, interactions |
