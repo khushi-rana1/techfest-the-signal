@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Techfest 30 | The Signal</title>
+<meta name="description" content="A 3D scroll-driven concept website for Techfest, IIT Bombay's 30th edition.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&family=Unbounded:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div id="load"><p>Tuning the signal...</p></div>
+<p class="fb">Your browser could not start 3D graphics. Open this page in a recent Chrome, Edge, Firefox or Safari to take the flight.</p>
+
+<nav class="rail" aria-label="Sections">
+ <button aria-label="Start"></button><button aria-label="Robotics zone"></button><button aria-label="AI zone"></button>
+ <button aria-label="Space zone"></button><button aria-label="Hackathon zone"></button><button aria-label="Land"></button>
+</nav>
+
+<main>
+<section class="sec c">
+ <h1><span>Techfest</span><b>30</b></h1>
+ <p>Thirty years of building the future. Now you can fly through it.</p>
+ <p class="hint">Scroll to launch</p>
+</section>
+<section class="sec r"><div class="blk"><h2>Robotics</h2><p>Machines that move, lift and think. Click the machine to open the zone.</p></div></section>
+<section class="sec l"><div class="blk"><h2>AI</h2><p>A cloud of points that behaves like one mind. Hover it and watch it react.</p></div></section>
+<section class="sec r"><div class="blk"><h2>Space</h2><p>Planets, rings and moons. Click the planet to read about the zone.</p></div></section>
+<section class="sec l"><div class="blk"><h2>Hackathon</h2><p>A grid of ideas, all building at once. Click it to join the build.</p></div></section>
+<section class="sec c end">
+ <h2>Ready to land?</h2>
+ <p>Dates and registration are on the official Techfest site.</p>
+ <a class="btn" href="https://techfest.org" target="_blank" rel="noopener">Go to Techfest</a>
+ <small>Concept demo for Techfest, IIT Bombay. Not an official Techfest page.</small>
+</section>
+</main>
+
+<aside id="panel" role="dialog" aria-labelledby="pt" hidden>
+ <h3 id="pt"></h3><p id="pd"></p><button id="px">Close</button>
+</aside>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
